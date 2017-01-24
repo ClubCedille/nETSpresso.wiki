@@ -1,9 +1,9 @@
 ## Configuration de l'environnement de développement
-Prérequis:
+#### Prérequis:
 * L'IDE Arduino doit être installé
 * Une copie du répertoire git doit être sur le poste (`git clone https://github.com/ClubCedille/nETSpresso.git`)
 
-Étapes:
+#### Étapes:
 
 1. Copier le contenu de `nETSpresso/box/libraries/` dans le dossier des librairies du IDE Arduino (sous Ubuntu: `/usr/share/arduino/libraries`)
 
